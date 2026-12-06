@@ -12,7 +12,6 @@ data/*
 !data/.gitkeep
 
 # Local working notes and course instructions (not part of submission)
-CLAUDE.md
 ZADATAK.md
 
 # OS / editor
